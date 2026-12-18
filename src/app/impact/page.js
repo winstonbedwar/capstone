@@ -12,17 +12,17 @@ const impactStats = [
   {
     index: "01",
     title:
-      "Mid November: lock the design. Choose the final sensors, confirm the biology, reach out to out-of-school mentors and finish remaining orders.",
+      "Mid January: keep integrating the sensors, start working out the sepsis detection logic, and begin building the clinical and technical dashboards.",
   },
   {
     index: "02",
     title:
-      "Late November: draw the circuit schematic, wire the sensors to the Arduino on a breadboard and test readings, including moisture noise.",
+      "Mid February: finish integrating the sensors, wrap up the sepsis logic, and complete the technical dashboard.",
   },
   {
     index: "03",
     title:
-      "December: laser cut stencils, apply gold leaf and mount electronics for prototype v1, and start sketching the app UI.",
+      "March: stress test the wireless connectivity modules, deploy the technical dashboard, and start wrapping up the clinical dashboard.",
   },
 ];
 
@@ -97,8 +97,8 @@ export default function Impact() {
             <div className="col-9">
               <Copy triggerPoint="#impact-info-heading" delay={0.2}>
                 <h2>
-                  Research and planning are well underway and the physical
-                  build is just starting. We are 90% confident we finish on our
+                  Our second prototype design is final and software
+                  integration is underway. We are 90% confident we finish on our
                   May timeline.
                 </h2>
               </Copy>
