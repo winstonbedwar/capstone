@@ -47,7 +47,7 @@ export default function Impact() {
               <Copy animateOnScroll={false} delay={1.75}>
                 <h4>
                   How Duoband got here, from our first check-in in May to our
-                  second prototype design. Keep scrolling for the full
+                  software dashboards. Keep scrolling for the full
                   timeline.
                 </h4>
               </Copy>

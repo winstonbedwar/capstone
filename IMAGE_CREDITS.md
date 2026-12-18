@@ -17,5 +17,7 @@ Graphics were generated for Duoband in the logo colors (#E5B13A on #17171A).
 | img10.jpg | Build detail hero | Unsplash photo-1727377255383-fb304fb08262 (soldering) |
 | img11.jpg | Build detail image strip | Unsplash photo-1631376604263-5d803038b389 (microcontroller) |
 | img12.jpg | Mission "E-waste" card | Unsplash photo-1564940675711-ea4bac5109a5 (circuit boards) |
+| img13.jpg | Progress slide 8 (November) | Generated: Duoband to Arduino to technical and clinical dashboards |
+| img14.jpg | Progress slide 9 (December) | Generated: technical dashboard with GSAP timeline |
 
 Originals from the template are in `../oreana-images-backup-original`.

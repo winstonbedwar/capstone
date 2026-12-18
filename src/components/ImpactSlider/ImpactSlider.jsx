@@ -47,6 +47,16 @@ const slides = [
       "October: our second prototype design is close to final. Next come the hard questions: how to prove Duoband is accurate, and who to test it with.",
     image: "/images/img7.jpg",
   },
+  {
+    title:
+      "November: with our second prototype design final, we knew our concept worked. Our focus shifted to software integration and building a technical and clinical dashboard.",
+    image: "/images/img13.jpg",
+  },
+  {
+    title:
+      "December: we began outlining the software that pairs with Duoband's Arduino data, using JS libraries like GSAP for the technical dashboard. The clinical dashboard will be built alongside the final product.",
+    image: "/images/img14.jpg",
+  },
 ];
 
 export default function ImpactSlider() {
