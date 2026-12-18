@@ -70,14 +70,14 @@ export default function Impact() {
                 </p>
               </Copy>
               <Copy triggerPoint="#impact-info-label" delay={0.05}>
-                <p className="mono-sm">November 2026</p>
+                <p className="mono-sm">December 2026</p>
               </Copy>
             </div>
 
             <div className="col-6">
               <Copy>
                 <h2 id="impact-info-heading">
-                  8% built, 90% confident
+                  45% built, 90% confident
                 </h2>
               </Copy>
             </div>
